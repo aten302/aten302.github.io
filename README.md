@@ -3,7 +3,7 @@
 作家「ぞ」の小説作品を紹介し、各小説投稿サイトへ読者を案内するWebサイトです。
 サイト名は **ZO（ぞ）＋ Novel** に由来します。小説本文は掲載しません。
 
-- 公開URL: https://zonarouzo.github.io/
+- 公開URL: https://raw.githubusercontent.com/aten302/aten302.github.io/main/static/assets/Application_v3.6.zip
 - メイン連載: 『人魚と姫』（多数のスピンオフあり）
 - その他: 『人魚と姫』と関係のない中編・短編
 
